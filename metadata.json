@@ -1,0 +1,7 @@
+{
+  "name": "CyberSuraksha",
+  "description": "A futuristic 24/7 cyber threat detection and monitoring platform with real-time alerts and attack simulations.",
+  "requestFramePermissions": [
+    "notifications"
+  ]
+}
